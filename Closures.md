@@ -36,10 +36,12 @@ Closure expression syntax has the following general form:
 Closure 로 
 
 * 문법 간소화, 읽기 좋은 코드를 구현하며
-* 지연 ?? 
+* 지연 ?? (질문)
 * 주변 컨텍스트의 값을 캡쳐하여 작업 수행 가능
 
 ***
+
+### Closure 로 문법 간소화 하는 과정 
 
 **func** performClosure(param: (String) -> Int) {
   param("Swift")
