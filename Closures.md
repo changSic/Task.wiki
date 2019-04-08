@@ -1,4 +1,4 @@
-#Closure
+# Closure
 
 ‘Closures are self-contained blocks of functionality that can be passed around and used in your code. Closures in Swift are similar to blocks in C and Objective-C and to lambdas in other programming languages.’
 
@@ -16,7 +16,7 @@ Q . value 를 "cupture" 한다. -> capture 라는 동작이 의미하는 게 뭐
 
 * 나중에 배운다더라
 
-##Expression
+## Expression
 
 Closure expression syntax has the following general form:
 
@@ -26,7 +26,7 @@ Closure expression syntax has the following general form:
 
 
 
-##Syntax Optimization
+## Syntax Optimization
 
 - Inferring parameter and return value types from context
 - Implicit returns from single-expression closures
