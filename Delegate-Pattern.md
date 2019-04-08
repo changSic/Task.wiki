@@ -1,6 +1,6 @@
-##Delegate Pattern
+## Delegate Pattern
 
-Delegation by App Development with Swfit
+Apple 이 설명하는 Delegation
 
 ‘Delegation is a design pattern, or common practice, that enables a class or structure to hand off, or delegate, some of its responsibilities to an instance of another type.
 It can help to think about delegation in the real world. If you delegate a task, you hand a task or responsibility to another person and expect them to handle it. For example, a manager may delegate a presentation to one of her employees, who would then be expected to prepare and deliver the presentation. Or a parent may delegate vacuuming the floor to one of their children, who would then handle the chore.
