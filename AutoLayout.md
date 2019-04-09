@@ -47,7 +47,12 @@ Frame 방식 -> Autoresizing masks -> **AutoLayout**
 * AutoLayout 방식
   * 내, 외적 변경 사항에 동적으로 반응
   * Frame 기반에 비해 느린 성능
-* [오토레이아웃과 Frame 방식으로 같은 UI 를 구현하는 예제]()
+* [오토레이아웃과 Frame 방식으로 같은 UI 를 구현하는 예제](<https://github.com/changSic/Task/tree/master/Week6/AutoLayout/AutoLayoutExample>)
+  * Frame 방식으로 구현할 때 safeAreaInsets 과 UIApplication.shared.statusBarFrame 으로 상태바와 safeArea 의 frame 값 얻어올 수 있다.
+    * viewdidload 에서는 safeAreaInset 프로퍼티 사용이 안되네 (아직 로드가 안됨.)
+      * *viewWillAppear -> viewWillLayoutSubviews -> viewDidLayoutSubviews -> viewDidAppear*
+      * viewWillLayoutSubviews 에서 safeAreaInset 프로퍼티 사용가능*
+      * *정확히 말하면 viewWillLayoutSubviews 전에 ViewSafeAreaInsetsDisChanged () 부터 사용가능 한 것.*
 
 ---
 
