@@ -1,7 +1,8 @@
 ## 코드로 구현하는 오토레이아웃 
 
 - AutoLayout Anchor
-- [실습프로젝트 AutoLayoutByCode](<https://github.com/changSic/Task/tree/master/Week6/AutoLayout/AutoLayoutByCode>)
+- [강의프로젝트 AutoLayoutByCode](<https://github.com/changSic/Task/tree/master/Week6/AutoLayout/AutoLayoutByCode>)
+- [과제프로젝트 - 스토리보드로, 코드로 오토레이아웃 구현하기](<https://github.com/changSic/Task/tree/master/Week6/AutoLayout/Assignment/ProblemAutoLayout>)
 
 ------
 
@@ -44,8 +45,8 @@
   - Top anchor
   - Bottom anchor
   - Center-Y anchor
-  - First baseline anchor
-  - Last baseline anchor
+  - First baseline anchor (안함)
+  - Last baseline anchor (안함)
 
 ### View 의 크기 (**Dimension Layout Anchors**)
 
