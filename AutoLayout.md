@@ -117,6 +117,7 @@ Frame 방식 -> Autoresizing masks -> **AutoLayout**
 
 ### Leading 과 Left 의 차이
 
+* FirstItem 쪽에서 Respect Language direction 버튼
 * 아랍과 같은 나라는 leading 이 오른쪽 편
 * 삶의 방식이 아예 다르기 때문에
 * Left 과 나라와 독립적으로 왼쪽을 표현.
@@ -142,7 +143,7 @@ Frame 방식 -> Autoresizing masks -> **AutoLayout**
 * UIView 는 자체 컨텐츠가 없어서 자체 사이즈를 정할 수 없음
   * UIViewNoIntrinsicMetric 이라는데
 * 객체별 Intricsic Content Size
-  * ![스크린샷 2019-04-09 오후 3.33.49](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 3.33.49.png)
+  * <img width="893" alt="스크린샷 2019-04-09 오후 3 33 49" src="https://user-images.githubusercontent.com/38423205/55786249-dabc4a80-5aee-11e9-868e-75d74d1df34c.png">
 
 
 
@@ -151,55 +152,11 @@ Frame 방식 -> Autoresizing masks -> **AutoLayout**
 * Intricsic Size 의 값을 기준으로
   * Content Hugging : 더이상 늘어나지 못하도록 **최대 크기 제한**
   * Content Compression Resistance : 더 이상 줄어들지 못하도록 **최소 크기 제한**
-  * ![스크린샷 2019-04-09 오후 3.35.31](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 3.35.31.png)
-  * ![스크린샷 2019-04-09 오후 3.35.36](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 3.35.36.png)
+  * <img width="764" alt="스크린샷 2019-04-09 오후 3 35 31" src="https://user-images.githubusercontent.com/38423205/55786284-ec055700-5aee-11e9-96e5-ff7ecf93cf3d.png">
+  * <img width="901" alt="스크린샷 2019-04-09 오후 3 35 36" src="https://user-images.githubusercontent.com/38423205/55786289-edcf1a80-5aee-11e9-967e-b6499d710192.png">
 
 ### Priorty
 
 * 상황에 따라 우선순위를 바꿔서 사용할 수 있다.
 * 코드로 우선순위를 바꿔서 특정 상황에 특정 버튼에 애니메이션을 준다던지 할 수 있다.
-
----
-
-
-
-## Autolayout Anchors
-
-( 코드로 구현하는 오토레이아웃 )
-
----
-
-NSLayoutContraint
-
-* 코드가 너무 길고 복잡 
-  * ![스크린샷 2019-04-09 오후 4.09.57](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 4.09.57.png)
-* 그래서 iOS9 부터 **NSLayoutAnchor** 나옴
-  * ![스크린샷 2019-04-09 오후 4.11.42](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 4.11.42.png)
-* 내부적으로는 NSLayoutContraint 를 사용하기 때문에 알고 있으면 더 잘 이해할 수 있다.
-
-### View 의 수평선, X축에 관련된 제약조건
-
-* 
-
-
-
-### Y
-
-
-
-AutoLayout 할 때 autoResizingMask 를 꺼줘야 하기 때문에 autoResizingMask 보고 넘어간다.
-
-* 코드로 오토레이아웃 잡을때는 꼭 아래의 구문으로 Mask 를 false 로 설정해야 함. 그렇지 않으면 mask 에 의해서도 제약조건이 걸리기 때문에 제약조건이 겹치거나 충돌하다.
-
-* firstView.translatesAutoresizingMaskIntoConstraints = **false** 
-
-![스크린샷 2019-04-09 오후 4.31.39](/Users/changsicjung/Desktop/Task.wiki/assets/스크린샷 2019-04-09 오후 4.31.39.png)
-
-
-
-autolayout 을 코드로 구현할 때는 view.safeAreaLayoutGuide 프로퍼티로 제약사항 건다
-
-(frame 은 view.safeAreaInset 이었었지? 차이점.)
-
-
 
